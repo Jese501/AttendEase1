@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+
+/config/local.php
+/config/secrets.php
+
+/vendor/
+/node_modules/
+
+*.log
+.DS_Store
+Thumbs.db
